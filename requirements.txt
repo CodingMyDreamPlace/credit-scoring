@@ -1,0 +1,28 @@
+# Core ML
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+imbalanced-learn==0.12.0
+
+# MLflow
+mlflow==2.9.2
+
+# API
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# Explicabilidad
+shap==0.44.1
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Testing
+pytest==7.4.4
+httpx==0.26.0
+
+# Data versioning (opcional)
+dvc==3.40.0
+dvc-azure==3.0.0
